@@ -249,7 +249,7 @@ export default function Homepage() {
                   <div>
                     <div className="font-medium">이메일</div>
                     {/* 이메일을 정하시면 여기를 바꿔 주세요 */}
-                    contact@jinjinwebsite.com
+                    gywls1766@gmail.com
                   </div>
                 </CardContent>
               </Card>
@@ -258,7 +258,7 @@ export default function Homepage() {
                   <Phone className="mt-0.5 h-4 w-4" />
                   <div>
                     <div className="font-medium">전화</div>
-                    010-1234-1234
+                    010-7683-9199
                   </div>
                 </CardContent>
               </Card>
@@ -267,7 +267,7 @@ export default function Homepage() {
                   <MapPin className="mt-0.5 h-4 w-4" />
                   <div>
                     <div className="font-medium">주소</div>
-                    서울특별시 (원하시는 주소로 변경)
+                    경상북도 경산시 대학로
                   </div>
                 </CardContent>
               </Card>
